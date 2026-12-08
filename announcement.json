@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "id": "welcome_2025_01",
-  "title": "مرحباً بك 🎬",
-  "message": "استمتع بالمشاهدة!",
+  "title": "مرحباً بك في سينما كيرا",
+  "message": "استمتع بمشاهدة افلامك ومسلسلاتك على كيرا وبس",
   "positivebtn": "حسناً",
   "negativebtn": "تيليجرام",
   "positiveAction": "dismiss",
   "negativeAction": "https://t.me/kr_kr1",
-  "showFrequency": "once"
+  "showFrequency": "always"
 }
