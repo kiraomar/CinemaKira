@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "id": "welcome_2025_01",
+  "title": "مرحباً بك 🎬",
+  "message": "استمتع بالمشاهدة!",
+  "positivebtn": "حسناً",
+  "negativebtn": "تيليجرام",
+  "positiveAction": "dismiss",
+  "negativeAction": "https://t.me/kr_kr1",
+  "showFrequency": "once"
+}
