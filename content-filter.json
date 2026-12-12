@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "enabled": true,
+  "strictMode": true,
+  "blockedGenres": [
+    "adult", "porn", "xxx", "18+", "erotic", "nsfw", "hentai",
+    "إباحي", "للبالغين", "جنسي"
+  ],
+  "blockedKeywords": [
+    "porn", "xxx", "sex", "erotic", "nude", "nsfw", "hardcore",
+    "hentai", "milf", "stepsister", "stepmom", "stepdaughter",
+    "إباحي", "اباحي", "سكس", "نيك", "عاري", "جنس", "شهواني", "إغراء"
+  ],
+  "blockedSources": [],
+  "blockedCategories": [],
+  "manualBlacklist": []
+}
