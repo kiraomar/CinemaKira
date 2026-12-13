@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "title": "تحديث جديد!",
-  "NewVersion": "1.0.0",
-  "downloadLink": "https://t.me/kr_kr1",
-  "changeLogMessage": "• تحسينات\n• إصلاحات",
+  "version": "2.0",
+  "title": "تحديث كبير — Kira Cinema 2.0",
+  "NewVersion": "2.0",
+  "downloadLink": "https://t.me/kr_kr1/12178",
+  "changeLogMessage": "🚫 منع تكرار الأفلام بين المصادر\n🔍 خيار «عرض جميع المصادر» في الرئيسية\n🛡️ فلتر محتوى تلقائي للبالغين\n📡 43 مصدراً عربياً من re-3arabi\n⚡ تشغيل تلقائي عند «مشاهدة»\n🐛 إصلاح كراش قسم المسلسلات\n📊 شاشة تقرير الأعطال\n🎬 تحسينات في المشغل والترجمة",
   "negativebtn": "لاحقاً",
-  "positivebtn": "تحديث",
-  "changelogTitle": "ما الجديد؟",
-  "forceUpdate": false
+  "positivebtn": "تحديث الآن",
+  "changelogTitle": "ما الجديد في 2.0؟",
+  "forceUpdate": true
 }
